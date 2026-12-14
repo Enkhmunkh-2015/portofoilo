@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090522">
+  <title>Enkhmunkh | Coding Work</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .coding-page-hero {
+      position: relative;
+      min-height: 300px;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      padding: 70px 20px;
+      text-align: center;
+      background:
+        linear-gradient(rgba(8, 3, 28, .32), rgba(4, 15, 52, .58)),
+        url("portfolio-hero.png") center 42% / cover no-repeat;
+      border-bottom: 1px solid rgba(174, 112, 255, .55);
+    }
+    .coding-page-hero h1 {
+      margin: 0;
+      font-size: clamp(32px, 6vw, 58px);
+      letter-spacing: .1em;
+      text-shadow: 0 0 12px #a63cff, 0 0 28px #842cff;
+    }
+    .coding-page-hero p {
+      margin: 15px 0 0;
+      color: #e2d7ff;
+      letter-spacing: .15em;
+      font-size: 13px;
+      font-weight: 800;
+    }
+    .coding-content {
+      min-height: 65vh;
+      padding: 75px 20px;
+      text-align: center;
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(99, 33, 180, .32), transparent 48%),
+        linear-gradient(180deg, #071d54, #100528 85%);
+    }
+    .coding-panel {
+      width: min(650px, 100%);
+      margin: 32px auto;
+      padding: clamp(24px, 5vw, 42px);
+      border: 1px solid rgba(174, 112, 255, .7);
+      border-radius: 18px;
+      background: rgba(35, 18, 83, .78);
+      box-shadow: 0 0 25px rgba(123, 48, 255, .24);
+    }
+    .coding-panel h2 {
+      margin: 0 0 12px;
+      font-size: clamp(22px, 4vw, 30px);
+      text-shadow: 0 0 12px #a63cff;
+    }
+    .coding-panel p {
+      color: #d8d1f3;
+      line-height: 1.7;
+    }
+    .old-work-link {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 14px 24px;
+      border: 1px solid #c27aff;
+      border-radius: 999px;
+      color: #fff;
+      background: rgba(120, 49, 205, .25);
+      box-shadow: 0 0 15px rgba(194, 122, 255, .35);
+      text-decoration: none;
+      font-weight: 900;
+      letter-spacing: .1em;
+      transition: .2s ease;
+    }
+    .old-work-link:hover {
+      transform: translateY(-3px);
+      border-color: #8ffaff;
+      box-shadow: 0 0 22px rgba(0, 220, 255, .3);
+    }
+    .coding-nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 28px auto 0;
+    }
+    .coding-nav a {
+      color: #83f3ff;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .1em;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="coding-page-hero">
+      <div>
+        <p>ENKHMUNKH'S PORTFOLIO</p>
+        <h1>MY CODING WORK</h1>
+        <p>WEBSITES · IDEAS · PROJECTS</p>
+      </div>
+    </header>
+
+    <section class="coding-content">
+      <p class="eyebrow">MY PREVIOUS WORK</p>
+      <h1>OLD WEBSITE</h1>
+      <div class="coding-panel">
+        <div class="card-icon">🌐</div>
+        <h2>Robloox Wiki</h2>
+        <p>This is my previous website. Press the button below to visit it and explore my earlier work.</p>
+        <a class="old-work-link"
+           href="https://roblooxwiki.netlify.app/"
+           target="_blank" rel="noopener noreferrer">
+          VISIT MY OLD WEBSITE ↗
+        </a>
+      </div>
+
+      <nav class="coding-nav" aria-label="Portfolio navigation">
+        <a href="index.html#home">← BACK TO HOME</a>
+        <a href="index.html#hobby">HOBBIES</a>
+        <a href="index.html#projects">PROJECTS</a>
+        <a href="index.html#contact">CONTACT</a>
+      </nav>
+    </section>
+  </main>
+</body>
+</html>
