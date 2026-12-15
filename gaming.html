@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090522">
+  <title>Enkhmunkh | Gaming</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .gaming-header {
+      padding: 58px 20px 34px;
+      text-align: center;
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(122, 44, 255, .42), transparent 55%),
+        linear-gradient(180deg, #100528, #071d54);
+      border-bottom: 1px solid rgba(174, 112, 255, .5);
+    }
+    .gaming-header h1 {
+      margin: 0;
+      color: #fff;
+      font-size: clamp(34px, 6vw, 58px);
+      letter-spacing: .12em;
+      text-shadow: 0 0 14px #a63cff, 0 0 28px #842cff;
+    }
+    .gaming-header p {
+      color: #d8d1f3;
+      letter-spacing: .12em;
+      font-weight: 700;
+    }
+    .game-comparison {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 26px;
+      width: min(1100px, 100%);
+      margin: 0 auto;
+    }
+    .game-card {
+      overflow: hidden;
+      border: 1px solid rgba(174, 112, 255, .72);
+      border-radius: 18px;
+      background: rgba(24, 12, 65, .86);
+      box-shadow: 0 0 24px rgba(123, 48, 255, .25);
+      text-align: left;
+    }
+    .game-card img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1.65 / 1;
+      object-fit: cover;
+    }
+    .game-copy {
+      padding: 22px;
+    }
+    .game-copy h2 {
+      margin: 0 0 12px;
+      color: #fff;
+      font-size: clamp(21px, 3vw, 30px);
+      letter-spacing: .08em;
+      text-shadow: 0 0 10px #a63cff;
+    }
+    .game-copy p {
+      margin: 0;
+      color: #e0d9f6;
+      line-height: 1.75;
+      font-size: 16px;
+    }
+    .gaming-navigation {
+      margin-top: 34px;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .gaming-navigation a {
+      display: inline-block;
+      padding: 11px 17px;
+      border: 1px solid rgba(174, 112, 255, .75);
+      border-radius: 999px;
+      color: #83f3ff;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .08em;
+      background: rgba(35, 18, 83, .6);
+    }
+    .gaming-navigation a:hover {
+      border-color: #83f3ff;
+      box-shadow: 0 0 14px rgba(0, 220, 255, .3);
+    }
+    @media (max-width: 720px) {
+      .game-comparison { grid-template-columns: 1fr; }
+      .game-copy { padding: 19px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="gaming-header">
+      <p class="eyebrow">ENKHMUNKH'S PORTFOLIO</p>
+      <h1>MY GAMING WORLD</h1>
+      <p>PLAY · CREATE · EXPLORE</p>
+    </header>
+
+    <section class="content-section">
+      <div class="game-comparison">
+        <article class="game-card">
+          <img src="minecraft-art.jpg" alt="Block-building Minecraft-inspired world">
+          <div class="game-copy">
+            <h2>MINECRAFT</h2>
+            <p>I like Minecraft because it supports my creativity. I can build, explore, and bring my own ideas to life.</p>
+          </div>
+        </article>
+
+        <article class="game-card">
+          <img src="roblox-art.jpg" alt="Roblox-inspired group of game avatars">
+          <div class="game-copy">
+            <h2>ROBLOX</h2>
+            <p>Roblox is a platform with thousands of games. Some games are high-quality and really enjoyable, while others are not very good or may not be suitable for younger children.</p>
+          </div>
+        </article>
+      </div>
+
+      <nav class="gaming-navigation" aria-label="Portfolio navigation">
+        <a href="index.html#home">← BACK TO HOME</a>
+        <a href="index.html#hobby">HOBBIES</a>
+        <a href="index.html#projects">PROJECTS</a>
+        <a href="index.html#contact">CONTACT</a>
+      </nav>
+    </section>
+  </main>
+</body>
+</html>

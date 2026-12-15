@@ -1,4 +1,8 @@
-* { box-sizing: border-box; }
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+* {
+  box-sizing: border-box;
+}
 
 html {
   scroll-behavior: smooth;
@@ -44,8 +48,17 @@ body {
   background-size: 170px 150px, 220px 190px, 190px 170px, 230px 200px, 130px 130px;
 }
 
-.topbar, .earth-message, .main-title, .name, .astronaut,
-.open-link, .scroll-note, .contact-shortcut { position: relative; z-index: 1; }
+.topbar,
+.earth-message,
+.main-title,
+.name,
+.astronaut,
+.open-link,
+.scroll-note,
+.contact-shortcut {
+  position: relative;
+  z-index: 1;
+}
 
 .topbar {
   width: min(900px, 100%);
@@ -58,15 +71,26 @@ body {
   letter-spacing: .04em;
 }
 
-.topbar a { color: white; text-decoration: none; }
-.topbar a:hover { color: #85f5ff; }
+.topbar a {
+  color: white;
+  text-decoration: none;
+}
+
+.topbar a:hover {
+  color: #85f5ff;
+}
+
 .top-line {
   height: 2px;
   flex: 1;
   background: linear-gradient(90deg, #a83cff, #16eaff);
   box-shadow: 0 0 10px #a83cff;
 }
-.code-mark { color: #23eaff; font-size: 1.25em; }
+
+.code-mark {
+  color: #23eaff;
+  font-size: 1.25em;
+}
 
 .earth-message {
   margin: 22px 0 13px;
@@ -92,6 +116,7 @@ body {
   box-shadow: 0 0 12px #a53dff, inset 0 0 12px rgba(165, 61, 255, .25);
   transition: transform .25s ease, box-shadow .25s ease;
 }
+
 .main-title:hover {
   transform: translateY(-3px);
   box-shadow: 0 0 22px #c45bff, inset 0 0 16px rgba(165, 61, 255, .35);
@@ -118,6 +143,7 @@ body {
   place-items: center;
   transition: transform .3s ease;
 }
+
 .astronaut-glow {
   position: absolute;
   width: 95%;
@@ -128,12 +154,14 @@ body {
   transform: rotate(-8deg);
   box-shadow: 0 0 14px #d54cff, 0 0 28px #872cff;
 }
+
 .astronaut-art {
   position: relative;
   z-index: 1;
   font-size: clamp(88px, 14vw, 145px);
   filter: drop-shadow(0 0 14px #b64cff);
 }
+
 .laptop {
   position: absolute;
   z-index: 2;
@@ -142,7 +170,11 @@ body {
   font-size: clamp(27px, 4vw, 42px);
   transform: rotate(-9deg);
 }
-.astronaut:hover, .astronaut.active { transform: scale(1.16); }
+
+.astronaut:hover,
+.astronaut.active {
+  transform: scale(1.16);
+}
 
 .open-link {
   margin-top: clamp(10px, 2vh, 22px);
@@ -159,6 +191,7 @@ body {
   border: 2px solid rgba(155, 99, 255, .9);
   clip-path: polygon(0 0, 28% 0, 28% 7%, 7% 7%, 7% 32%, 0 32%, 0 0, 100% 0, 100% 32%, 93% 32%, 93% 7%, 72% 7%, 72% 0, 100% 0, 100% 100%, 72% 100%, 72% 93%, 93% 93%, 93% 68%, 100% 68%, 100% 100%, 0 100%, 0 68%, 7% 68%, 7% 93%, 28% 93%, 28% 100%, 0 100%);
 }
+
 .contact-shortcut {
   margin-top: 16px;
   color: #86f4ff;
@@ -167,6 +200,7 @@ body {
   letter-spacing: .16em;
   text-decoration: none;
 }
+
 .scroll-note {
   margin-top: 14px;
   color: #b9dfff;
@@ -181,19 +215,27 @@ body {
   scroll-margin-top: 0;
   background: linear-gradient(180deg, #071d54, #100528 80%);
 }
-.projects h2, .contact h2 {
+
+.projects h2,
+.contact h2 {
   margin: 12px 0;
   font-size: clamp(28px, 5vw, 48px);
   letter-spacing: .08em;
   text-shadow: 0 0 14px #a63cff;
 }
+
 .section-kicker {
   color: #bda5ff;
   letter-spacing: .2em;
   font-size: 12px;
   font-weight: 800;
 }
-.page-section > p:not(.section-kicker) { color: #d8d1f3; line-height: 1.6; }
+
+.page-section>p:not(.section-kicker) {
+  color: #d8d1f3;
+  line-height: 1.6;
+}
+
 .project-grid {
   width: min(900px, 100%);
   margin: 38px auto;
@@ -201,23 +243,42 @@ body {
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
 }
-.project-card, .contact-card {
+
+.project-card,
+.contact-card {
   padding: 25px 18px;
   border: 1px solid rgba(174, 112, 255, .65);
   border-radius: 16px;
   background: rgba(35, 18, 83, .65);
   box-shadow: 0 0 18px rgba(123, 48, 255, .2);
 }
-.card-icon { font-size: 34px; }
-.project-card p, .contact-card p { color: #c9c1e8; line-height: 1.5; }
+
+.card-icon {
+  font-size: 34px;
+}
+
+.project-card p,
+.contact-card p {
+  color: #c9c1e8;
+  line-height: 1.5;
+}
 
 .contact {
   background:
     radial-gradient(ellipse at 50% 20%, rgba(101, 25, 180, .35), transparent 50%),
     linear-gradient(180deg, #100528, #061a49);
 }
-.contact-card { width: min(420px, 100%); margin: 35px auto; }
-.contact-icon { font-size: 42px; color: #8df8ff; }
+
+.contact-card {
+  width: min(420px, 100%);
+  margin: 35px auto;
+}
+
+.contact-icon {
+  font-size: 42px;
+  color: #8df8ff;
+}
+
 .contact-button {
   display: inline-block;
   margin-top: 12px;
@@ -230,7 +291,10 @@ body {
   letter-spacing: .12em;
   box-shadow: 0 0 14px rgba(185, 108, 255, .4);
 }
-.contact-button:hover { background: rgba(185, 108, 255, .2); }
+
+.contact-button:hover {
+  background: rgba(185, 108, 255, .2);
+}
 
 .back-link {
   display: inline-block;
@@ -241,21 +305,71 @@ body {
   letter-spacing: .1em;
   font-size: 13px;
 }
-.back-link:hover, .contact-shortcut:hover { text-shadow: 0 0 12px #7defff; }
 
-.teleporting { animation: teleportFlash .55s ease; }
+.back-link:hover,
+.contact-shortcut:hover {
+  text-shadow: 0 0 12px #7defff;
+}
+
+.teleporting {
+  animation: teleportFlash .55s ease;
+}
+
 @keyframes teleportFlash {
-  0% { filter: brightness(1); }
-  35% { filter: brightness(2.5) hue-rotate(35deg); }
-  100% { filter: brightness(1); }
+  0% {
+    filter: brightness(1);
+  }
+
+  35% {
+    filter: brightness(2.5) hue-rotate(35deg);
+  }
+
+  100% {
+    filter: brightness(1);
+  }
 }
 
 @media (max-width: 620px) {
-  .hero { min-height: 100svh; padding: 28px 18px 42px; }
-  .topbar { gap: 9px; flex-wrap: wrap; justify-content: center; }
-  .top-line { min-width: 20px; }
-  .main-title { letter-spacing: .045em; padding: 11px 14px; }
-  .name { letter-spacing: .07em; }
-  .project-grid { grid-template-columns: 1fr; }
-  .page-section { padding: 65px 20px; }
+  .hero {
+    min-height: 100svh;
+    padding: 28px 18px 42px;
+  }
+
+  .topbar {
+    gap: 9px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .top-line {
+    min-width: 20px;
+  }
+
+  .main-title {
+    letter-spacing: .045em;
+    padding: 11px 14px;
+  }
+
+  .name {
+    letter-spacing: .07em;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .page-section {
+    padding: 65px 20px;
+  }
+}
+
+.project-grid a {
+  text-decoration: none;
+  color: white;
+}
+
+.project-grid {
+   font-family: "Press Start 2P", system-ui;
+  font-weight: 400;
+  font-style: normal;
 }
